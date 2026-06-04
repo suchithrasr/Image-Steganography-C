@@ -1,0 +1,8 @@
+stego
+a.out
+*.o
+stego.bmp
+output.txt
+.DS_Store
+*.swp
+.vscode/
